@@ -1,0 +1,12 @@
+# Tailored per-application CVs are local-only and never committed
+tailored/
+
+# Local build previews and LaTeX scratch files
+.build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
