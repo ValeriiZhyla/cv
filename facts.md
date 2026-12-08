@@ -90,7 +90,7 @@ or claim items listed under **Explicitly Excluded**.
 ## Verified Technical Skills
 
 ### Core (Active, Interview-Ready)
-- **Languages:** Java (deep JVM), Python, SQL (deep DB/SQL), Bash
+- **Languages:** Java (deep JVM, GraalVM, JNI, JNA), Python, SQL (deep DB/SQL), Bash
 - **Backend & APIs:** Spring Boot, FastAPI, SQLAlchemy, Pydantic, REST, gRPC, GraphQL, OpenAPI / Swagger, Protobuf, Hibernate, JDBC, Apache Camel
 - **Distributed Systems & Messaging:** NATS Core, NATS JetStream, Apache Kafka, Event-Driven Architecture, Microservices
 - **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation, Coding Agents
@@ -100,6 +100,7 @@ or claim items listed under **Explicitly Excluded**.
 - **Testing & Architecture:** JUnit, Mockito, Cucumber, Testcontainers, Playwright, TDD, Software Architecture, DDD (Domain-Driven Design), ADRs, UML, JVM Profiling
 
 ### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
+- **Languages (tailor into Technical Skills when a posting requires them; do not invent prior production roles):** Kotlin, Go
 - **Cloud & IaC:** AWS, Terraform
 - **Observability:** OpenTelemetry
 - **Frontend / Full-stack:** TypeScript, JavaScript, HTML, CSS, React, Next.js (multiple full-stack projects); Vue.js (historical — IDS GmbH)
