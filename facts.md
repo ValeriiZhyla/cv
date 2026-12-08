@@ -67,11 +67,17 @@ or claim items listed under **Explicitly Excluded**.
 ## Education
 
 - **Institution:** Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany
-- **M.Sc. Computer Science:** Apr 2022 – May 2024
-  - *Minor:* Business Administration
-  - *Specializations:* Software Architecture and Quality, Machine Learning, Bioinformatics
-- **B.Sc. Computer Science:** Oct 2017 – Mar 2022
-  - *Minor:* Business Administration
+- **M.Sc. Computer Science:** Apr 2022 – May 2024 *(final grade 1.6; do not show grades or thesis by default on CVs)*
+  - *Official Specializations:*
+    - **Software Engineering and Compiler Construction** (1.6): Software Architecture and Quality (1.0), Software-Evolution (1.3), Model-Driven Software Development (1.3), Requirements Engineering (1.3), Software Engineering II, Software Product Line Engineering, Software Test and Quality Management.
+    - **Telematics** (1.7): Distributed Computing (1.0), Web Applications and Service-Oriented Architectures II, Telematics.
+  - *Elective:* Data Science I (1.7), Computer Architecture, Formal Systems.
+  - *Minor:* Business Economics (2.0; Entrepreneurship & Startup Experience 1.3, Market Engineering, Auction Theory).
+  - *Master's Thesis (1.0 — omit by default):* "Performance Modeling of Distributed Computing" (collaboration involving the CERN computational grid). Reference only if explicitly requested, emphasizing distributed systems / automation rather than ML.
+- **B.Sc. Computer Science:** Oct 2017 – Mar 2022 *(do not show grade or thesis by default on CVs)*
+  - *Minor:* Business Administration (1.9; Financial Data Science 1.7, Financial & Cost Accounting 1.3, Finance & Accounting).
+  - *Notable Electives:* Web Applications & Service-Oriented Architectures I (1.0), Mobile Computing & IoT, HCI.
+  - *Bachelor's Thesis (omit by default):* "Analysis and Guarantee of Operational Requirements of Microservices".
 
 ---
 
