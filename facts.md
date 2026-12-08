@@ -21,10 +21,12 @@ or claim items listed under **Explicitly Excluded**.
 
 ## Core Engineering Strengths
 
-- Deep **JVM / Java** knowledge and production backend engineering (Spring Boot).
-- Deep **SQL & relational database** knowledge (PostgreSQL internals/optimization, Oracle, CloudNativePG).
-- Strong **software architecture**, **distributed systems**, and **UML** modeling proficiency.
-- Practical **Python / FastAPI / MCP** engineering for AI workflows and developer automation.
+- Deep **JVM / Java** knowledge (including JVM profiling) and production backend engineering (Spring Boot).
+- Deep **SQL & relational database** knowledge (PostgreSQL profiling/optimization, zero-downtime DB migrations, Oracle, CloudNativePG).
+- Strong **software architecture**, **distributed systems**, **ADRs / design reviews**, **zero-trust architecture**, and **UML** modeling proficiency.
+- Production reliability & delivery: **observability, metrics, alerting**, **Kubernetes / Helm** deployment automation, and deep **GitLab CI/CD** expertise.
+- Practical **Python / FastAPI / MCP** engineering for AI workflows, developer automation, and AI-ready technical documentation.
+- Technical leadership: mentoring engineers and running internal knowledge-sharing workshops (AI, Java, Spring Boot, Kubernetes).
 
 ---
 
@@ -40,8 +42,11 @@ or claim items listed under **Explicitly Excluded**.
   1. **B2B integration productization:** Drove the transition from bespoke B2B integrations to reusable product capabilities across an enterprise software portfolio, adopted by approximately 10 major customers and established as the standard for new integrations.
   2. **High-throughput energy data platform:** Owned the architecture and core implementation of a highly available energy data platform (Java, Spring Boot, NATS Core / NATS JetStream, PostgreSQL, Kubernetes), modernizing legacy components with horizontally scalable services designed for sustained 1M+ events/min and recovery from component failures.
   3. **Funded AI engineering initiative & MCP automation:** Launched a funded AI engineering initiative; technically lead a cross-team group of engineers developing Python/FastAPI MCP integrations and automation for code review, onboarding, and integration testing, used by dozens of employees across Engineering, QA, and Product.
-  4. **Cross-team architectural leadership:** Initiated architectural improvements by identifying systemic bottlenecks, validating solutions through proofs of concept, and guiding engineering teams through implementation and operational handover.
+  4. **Cross-team architectural leadership, ADRs & mentoring:** Initiated architectural improvements by identifying systemic bottlenecks, validating solutions through proofs of concept, running design evaluations and architecture reviews, writing ADRs, and guiding engineering teams through implementation and operational handover. Mentor engineers and run internal knowledge-sharing workshops on AI, Java, Spring Boot, and Kubernetes.
   5. **Service contracts & decoupling:** Drove the shift from rigid, centrally managed abstractions to team-owned data models and service contracts, designing and implementing the initial solutions while preserving stable external interfaces.
+  6. **Automated Kubernetes / Helm installer (10+ products):** Building a fully automated Helm-based Kubernetes infrastructure installer handling database migrations, secrets, and configuration across 10+ selectable enterprise products.
+  7. **Product-wide AI-ready documentation transformation (100+ engineers):** Reforming product documentation across an organization of 100+ engineers into a structure that evolves alongside rapid AI-assisted development.
+  8. **Production reliability, performance & security:** Hands-on ownership of observability, metrics, alerting, zero-downtime database migrations, JVM and PostgreSQL profiling, and zero-trust architecture principles.
 
 ### Software Engineer (Part-time) — VIVAVIS AG
 - **Dates:** Jul 2021 – May 2024
@@ -88,12 +93,13 @@ or claim items listed under **Explicitly Excluded**.
 - **Backend & APIs:** Spring Boot, FastAPI, REST, gRPC, GraphQL, Hibernate, JDBC, Apache Camel
 - **Distributed Systems & Messaging:** NATS Core, NATS JetStream, Apache Kafka, Event-Driven Architecture, Microservices
 - **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation
-- **Data & Storage:** PostgreSQL, CloudNativePG, Redis, SQLite, Oracle, Liquibase
-- **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD, Prometheus, Grafana, Maven
-- **Testing & Architecture:** JUnit, Mockito, Cucumber, TDD, Software Architecture, UML
+- **Data & Storage:** PostgreSQL (profiling & tuning), CloudNativePG, Redis, SQLite, Oracle, Liquibase, Zero-Downtime DB Migrations
+- **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD (strong), Prometheus, Grafana, Alerting, Maven
+- **Testing, Security & Architecture:** JUnit, Mockito, Cucumber, TDD, Software Architecture, ADRs, Zero-Trust Architecture, UML, JVM Profiling
 
 ### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
 - **Cloud:** AWS
+- **Observability:** OpenTelemetry
 - **Frontend (historical — IDS GmbH):** Vue.js
 
 ---
