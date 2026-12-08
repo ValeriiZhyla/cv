@@ -60,35 +60,27 @@ build_masters() {
   local preview_dir="$REPO_ROOT/.build/previews"
 
   compile_one \
-    "$REPO_ROOT/variants/backend.tex" \
-    "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$preview_dir/backend.png" || true)"
+    "$REPO_ROOT/variants/en.tex" \
+    "$REPO_ROOT/dist/Valerii_Zhyla_CV_EN.pdf" \
+    "$([[ $PREVIEW -eq 1 ]] && echo "$preview_dir/en.png" || true)"
 
-  cp "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend.pdf" "$REPO_ROOT/CV Valerii Zhyla.pdf"
-
-  compile_one \
-    "$REPO_ROOT/variants/ai-platform.tex" \
-    "$REPO_ROOT/dist/Valerii_Zhyla_CV_AI_Platform.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$preview_dir/ai-platform.png" || true)"
+  cp "$REPO_ROOT/dist/Valerii_Zhyla_CV_EN.pdf" "$REPO_ROOT/CV Valerii Zhyla.pdf"
 
   compile_one \
-    "$REPO_ROOT/variants/backend-de.tex" \
-    "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend_DE.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$preview_dir/backend-de.png" || true)"
+    "$REPO_ROOT/variants/de.tex" \
+    "$REPO_ROOT/dist/Valerii_Zhyla_CV_DE.pdf" \
+    "$([[ $PREVIEW -eq 1 ]] && echo "$preview_dir/de.png" || true)"
 }
 
 if [[ ${#ARGS[@]} -eq 0 || "${ARGS[0]}" == "all" ]]; then
   build_masters
-elif [[ "${ARGS[0]}" == "backend" ]]; then
-  compile_one "$REPO_ROOT/variants/backend.tex" "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$REPO_ROOT/.build/previews/backend.png" || true)"
-  cp "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend.pdf" "$REPO_ROOT/CV Valerii Zhyla.pdf"
-elif [[ "${ARGS[0]}" == "ai-platform" ]]; then
-  compile_one "$REPO_ROOT/variants/ai-platform.tex" "$REPO_ROOT/dist/Valerii_Zhyla_CV_AI_Platform.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$REPO_ROOT/.build/previews/ai-platform.png" || true)"
-elif [[ "${ARGS[0]}" == "backend-de" ]]; then
-  compile_one "$REPO_ROOT/variants/backend-de.tex" "$REPO_ROOT/dist/Valerii_Zhyla_CV_Backend_DE.pdf" \
-    "$([[ $PREVIEW -eq 1 ]] && echo "$REPO_ROOT/.build/previews/backend-de.png" || true)"
+elif [[ "${ARGS[0]}" == "en" ]]; then
+  compile_one "$REPO_ROOT/variants/en.tex" "$REPO_ROOT/dist/Valerii_Zhyla_CV_EN.pdf" \
+    "$([[ $PREVIEW -eq 1 ]] && echo "$REPO_ROOT/.build/previews/en.png" || true)"
+  cp "$REPO_ROOT/dist/Valerii_Zhyla_CV_EN.pdf" "$REPO_ROOT/CV Valerii Zhyla.pdf"
+elif [[ "${ARGS[0]}" == "de" ]]; then
+  compile_one "$REPO_ROOT/variants/de.tex" "$REPO_ROOT/dist/Valerii_Zhyla_CV_DE.pdf" \
+    "$([[ $PREVIEW -eq 1 ]] && echo "$REPO_ROOT/.build/previews/de.png" || true)"
 else
   tex_file="${ARGS[0]}"
   if [[ ! -f "$tex_file" ]]; then

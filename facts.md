@@ -107,7 +107,7 @@ or claim items listed under **Explicitly Excluded**.
 
 ---
 
-## Selected Projects (Public, Verified)
+## Open Source Projects (Public, Verified — Omit by Default)
 
 ### Job Radar (`github.com/ValeriiZhyla/job-radar` · `jobs.valeriizhyla.com`)
 - **What it is:** Self-hosted, multi-user AI job-search workspace and application tracker built with Python, FastAPI, SQLite, and Docker Compose.
@@ -116,7 +116,7 @@ or claim items listed under **Explicitly Excluded**.
   - Three unprivileged Docker containers (`web`, durable background `worker`, and a networkless `cv-parser` sandbox for untrusted CV parsing).
   - Local stdio MCP server and remote HTTPS MCP server with OAuth 2.1 for AI clients (read-only by default with guarded write controls and prompt-injection containment).
   - Optional email digests and Telegram bot notifications.
-- **When to include:** Default on `variants/ai-platform.tex`; optional swap-in on tailored CVs for Python, FastAPI, AI/LLM, or MCP roles. Usually omit on pure Java/enterprise backend CVs to maximize space for VIVAVIS impact.
+- **When to include:** Omit from master CVs by default. Optionally add under an **Open Source** section (not "Selected Project") only when tailoring for AI-native startups, DevTools, or Applied AI roles that specifically value public LLM/MCP repositories.
 
 ---
 

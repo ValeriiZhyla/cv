@@ -6,11 +6,10 @@ LaTeX CV sources built locally with [Tectonic](https://tectonic-typesetting.gith
 
 ## Master variants
 
-| Variant | Source | PDF | Focus |
+| Variant | Source | PDF | Use for |
 | --- | --- | --- | --- |
-| Backend (EN, default) | `variants/backend.tex` | `dist/Valerii_Zhyla_CV_Backend.pdf` | Senior/Staff Backend, Distributed Systems, Architecture |
-| AI & Platform (EN) | `variants/ai-platform.tex` | `dist/Valerii_Zhyla_CV_AI_Platform.pdf` | AI Engineering, MCP/Developer Tooling, Python/FastAPI |
-| Backend (DE) | `variants/backend-de.tex` | `dist/Valerii_Zhyla_CV_Backend_DE.pdf` | German-language DACH backend & architecture roles |
+| English (default) | `variants/en.tex` | `dist/Valerii_Zhyla_CV_EN.pdf` | English-language roles (synced to `CV Valerii Zhyla.pdf`) |
+| German | `variants/de.tex` | `dist/Valerii_Zhyla_CV_DE.pdf` | German-language DACH roles |
 
 ## Build locally
 

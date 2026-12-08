@@ -22,7 +22,7 @@ Install both tools locally (no full TeX Live installation required):
    - Keep the `\ifPDFTeX` guard intact so the layout compiles under both `tectonic` and Overleaf/`pdflatex`.
 
 3. **`variants/*.tex`**
-   - Replace the master variants with 1–3 role or language archetypes that match your target positions.
+   - Replace the master variants with 1–2 language or role archetypes (e.g., `en.tex` and `de.tex`) that match your target positions.
    - Keep `\input{style.tex}` at the top of every variant (and use `\usepackage[ngerman]{babel}` or the appropriate `babel` option for non-English variants).
 
 4. **`scripts/build.sh` and `index.html`**
