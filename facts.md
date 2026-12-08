@@ -36,7 +36,7 @@ or claim items listed under **Explicitly Excluded**.
 - **Dates:** May 2024 – Present
 - **Location:** Remote, Germany
 - **Confirmed stack:**
-  - **Backend & distributed systems:** Java, Spring Boot, PostgreSQL, Kubernetes, NATS Core, NATS JetStream.
+  - **Backend & distributed systems:** Java, Spring Boot, PostgreSQL, TimescaleDB (full production feature set), Kubernetes, NATS Core, NATS JetStream.
   - **AI & engineering automation:** primarily Python, FastAPI, Model Context Protocol (MCP).
 - **Verified achievements:**
   1. **B2B integration productization:** Drove the transition from bespoke B2B integrations to reusable product capabilities across an enterprise software portfolio, adopted by approximately 10 major customers and established as the standard for new integrations.
@@ -93,7 +93,7 @@ or claim items listed under **Explicitly Excluded**.
 - **Backend & APIs:** Spring Boot, FastAPI, REST, gRPC, GraphQL, Hibernate, JDBC, Apache Camel
 - **Distributed Systems & Messaging:** NATS Core, NATS JetStream, Apache Kafka, Event-Driven Architecture, Microservices
 - **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation
-- **Data & Storage:** PostgreSQL (profiling & tuning), CloudNativePG, Redis, SQLite, Oracle, Liquibase, Zero-Downtime DB Migrations
+- **Data & Storage:** PostgreSQL (profiling & tuning), TimescaleDB, CloudNativePG, Redis, SQLite, Oracle, Liquibase, Zero-Downtime DB Migrations
 - **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD (strong), Prometheus, Grafana, Alerting, Maven
 - **Testing, Security & Architecture:** JUnit, Mockito, Cucumber, TDD, Software Architecture, ADRs, Zero-Trust Architecture, UML, JVM Profiling
 
