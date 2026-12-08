@@ -17,9 +17,7 @@ polluting Git history or fabricating experience.
 - **Ground truth only:** Read `facts.md` first. Every technology, metric, role,
   date, and project must be verified in `facts.md` or the chosen master `.tex`.
   Never invent claims, inflate scale, or copy unverified JD keywords.
-- **Respect `TODO` boundaries in `facts.md`:** Do not attach unconfirmed tech
-  stacks to individual VIVAVIS bullets unless Valerii has confirmed them in
-  `facts.md` or in the current conversation.
+- **Respect boundaries in `facts.md`:** Never use anything under `Explicitly Excluded` (legacy inflated metrics or unconfirmed university-only skills), and do not oversell `Working Familiarity` items (e.g., AWS) as a primary specialty.
 - **No unnecessary churn:** If one of the 3 committed master PDFs in `dist/`
   already fits >=90% of the posting cleanly, recommend sending that master PDF
   as-is instead of making cosmetic edits.

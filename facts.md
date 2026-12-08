@@ -4,7 +4,7 @@ This file is the **single factual ground truth** for all master CV variants and 
 on-demand tailored CVs. AI agents tailoring a CV **must only** draw skills,
 metrics, roles, dates, and projects that are explicitly documented here (or already
 present in the master variant `.tex` files). Never invent metrics, inflate scope,
-or attach technologies to roles/bullets where they are not confirmed below.
+or claim items listed under **Explicitly Excluded**.
 
 ---
 
@@ -19,15 +19,27 @@ or attach technologies to roles/bullets where they are not confirmed below.
 
 ---
 
+## Core Engineering Strengths
+
+- Deep **JVM / Java** knowledge and production backend engineering (Spring Boot).
+- Deep **SQL & relational database** knowledge (PostgreSQL internals/optimization, Oracle, CloudNativePG).
+- Strong **software architecture**, **distributed systems**, and **UML** modeling proficiency.
+- Practical **Python / FastAPI / MCP** engineering for AI workflows and developer automation.
+
+---
+
 ## Work Experience
 
 ### Senior Software Engineer (Full-time) — VIVAVIS AG
 - **Dates:** May 2024 – Present
 - **Location:** Remote, Germany
+- **Confirmed stack:**
+  - **Backend & distributed systems:** Java, Spring Boot, PostgreSQL, Kubernetes, NATS Core, NATS JetStream.
+  - **AI & engineering automation:** primarily Python, FastAPI, Model Context Protocol (MCP).
 - **Verified achievements:**
   1. **B2B integration productization:** Drove the transition from bespoke B2B integrations to reusable product capabilities across an enterprise software portfolio, adopted by approximately 10 major customers and established as the standard for new integrations.
-  2. **High-throughput energy data platform:** Owned the architecture and core implementation of a highly available energy data platform, modernizing legacy components with horizontally scalable services designed for sustained 1M+ events/min and recovery from component failures.
-  3. **Funded AI engineering initiative & MCP automation:** Launched a funded AI engineering initiative; technically lead a cross-team group of engineers developing MCP integrations and automation for code review, onboarding, and integration testing, used by dozens of employees across Engineering, QA, and Product.
+  2. **High-throughput energy data platform:** Owned the architecture and core implementation of a highly available energy data platform (Java, Spring Boot, NATS Core / NATS JetStream, PostgreSQL, Kubernetes), modernizing legacy components with horizontally scalable services designed for sustained 1M+ events/min and recovery from component failures.
+  3. **Funded AI engineering initiative & MCP automation:** Launched a funded AI engineering initiative; technically lead a cross-team group of engineers developing Python/FastAPI MCP integrations and automation for code review, onboarding, and integration testing, used by dozens of employees across Engineering, QA, and Product.
   4. **Cross-team architectural leadership:** Initiated architectural improvements by identifying systemic bottlenecks, validating solutions through proofs of concept, and guiding engineering teams through implementation and operational handover.
   5. **Service contracts & decoupling:** Drove the shift from rigid, centrally managed abstractions to team-owned data models and service contracts, designing and implementing the initial solutions while preserving stable external interfaces.
 
@@ -36,15 +48,19 @@ or attach technologies to roles/bullets where they are not confirmed below.
 - **Location:** Remote, Germany
 - **Verified achievements:**
   1. **Spring Boot modernization:** Advocated for Spring Boot adoption over proprietary Java frameworks, reengineered legacy backend services, and analyzed existing architectures to support modernization.
-  2. **Kubernetes & high availability:** Designed and deployed Kubernetes-based infrastructure and highly available applications to meet strict availability SLAs.
-  3. **Regulatory & stakeholder translation:** Translated regulatory and business requirements into technical specifications, collaborating with stakeholders on interface design and implementation.
+  2. **Kubernetes & CI/CD modernization:** Designed and deployed Kubernetes-based infrastructure and highly available applications to meet strict availability SLAs; built CI/CD pipelines with GitLab CI/CD, Docker, and Kubernetes to move from legacy deployment methods to container-based strategies.
+  3. **Distributed services & integration:** Designed and improved fault-tolerant distributed services and high-load microservices using REST, MQ communication, Spring Boot, and Apache frameworks (including Apache Camel).
+  4. **Database optimization:** Optimized high-load production PostgreSQL databases for throughput and reliability.
+  5. **Testing & quality practices:** Led adoption of automated testing and TDD practices in Java projects using JUnit, Mockito, and Cucumber.
+  6. **Regulatory & international stakeholders:** Translated regulatory and business requirements into technical specifications, collaborating with stakeholders across multiple countries on interface design and reusable solutions.
 
 ### Working Student Software Engineer (Part-time) — IDS GmbH
 - **Dates:** Mar 2018 – Jul 2021
 - **Location:** Ettlingen, Germany
 - **Verified achievements:**
-  1. **Full-stack enterprise apps:** Designed, developed, and maintained full-stack enterprise applications, including backend services, database integrations, and user interfaces.
-  2. **Database & workflow automation:** Designed and maintained PostgreSQL and Oracle database schemas, queries, and integrations, while automating operational workflows.
+  1. **Full-stack & internal web apps:** Designed, developed, and maintained full-stack enterprise applications—including internal data analysis and visualization web apps using Spring Boot and Vue.js, and data processing/analysis tools in Java and Python.
+  2. **Legacy refactoring:** Contributed to refactoring a critical legacy system to improve performance, reliability, and maintainability.
+  3. **Database & workflow automation:** Designed, maintained, and optimized PostgreSQL and Oracle database schemas, queries, and integrations; automated operational tasks and workflows with Bash and Python.
 
 ---
 
@@ -52,18 +68,27 @@ or attach technologies to roles/bullets where they are not confirmed below.
 
 - **Institution:** Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany
 - **M.Sc. Computer Science:** Apr 2022 – May 2024
+  - *Minor:* Business Administration
+  - *Specializations:* Software Architecture and Quality, Machine Learning, Bioinformatics
 - **B.Sc. Computer Science:** Oct 2017 – Mar 2022
+  - *Minor:* Business Administration
 
 ---
 
 ## Verified Technical Skills
 
-- **Languages:** Java, Python, SQL
-- **Backend:** Spring Boot, FastAPI
-- **Distributed Systems:** NATS JetStream, Apache Kafka, Event-Driven Architecture
-- **AI & Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation
-- **Data & Storage:** PostgreSQL, Redis, CloudNativePG, SQLite (and Oracle from IDS GmbH)
-- **Infrastructure:** Kubernetes, Helm, Docker (Docker Compose)
+### Core (Active, Interview-Ready)
+- **Languages:** Java (deep JVM), Python, SQL (deep DB/SQL), Bash
+- **Backend & APIs:** Spring Boot, FastAPI, REST, gRPC, GraphQL, Hibernate, JDBC, Apache Camel
+- **Distributed Systems & Messaging:** NATS Core, NATS JetStream, Apache Kafka, Event-Driven Architecture, Microservices
+- **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation
+- **Data & Storage:** PostgreSQL, CloudNativePG, Redis, SQLite, Oracle, Liquibase
+- **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD, Prometheus, Grafana, Maven
+- **Testing & Architecture:** JUnit, Mockito, Cucumber, TDD, Software Architecture, UML
+
+### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
+- **Cloud:** AWS
+- **Frontend (historical — IDS GmbH):** Vue.js
 
 ---
 
@@ -89,10 +114,7 @@ or attach technologies to roles/bullets where they are not confirmed below.
 
 ---
 
-## TODO — Valerii to Confirm (Do NOT assume until filled in)
+## Explicitly Excluded (Do NOT Use)
 
-Until confirmed below, **do not** attach specific technologies from the Skills section to individual VIVAVIS Senior SE bullets:
-- [ ] Exact stack used for the **1M+ events/min energy data platform** (e.g., Java/Spring Boot, NATS JetStream vs. Kafka, PostgreSQL/CloudNativePG, Redis, Kubernetes).
-- [ ] Exact stack used for the **funded AI engineering initiative / MCP integrations** (e.g., Python/FastAPI, TypeScript, specific LLM providers).
-- [ ] Exact stack used for the **B2B integration productization** and **service contracts**.
-- [ ] Any additional verified scale/team metrics (e.g., team count, latency/uptime SLAs, M.Sc. thesis topic if relevant to AI/distributed systems).
+- **Legacy post-uni percentages and rough counts:** Do not pull unverified or inflated numbers from early-career drafts (`300%`, `400%`, `200%`, `80%`, `60%`, `50%`, `30%`, `10 TB`, `99.99%`, `200k+ LOC`, `50+`, `40+`, `20+`, `10+`, `8`, `6`). Keep only the vetted metrics above (`~10 major customers`, `1M+ events/min`, `dozens of employees`).
+- **Unconfirmed / university-only skills:** Do not list `MongoDB`, `Apache Hadoop`, `Apache Spark`, or `PyTorch` unless explicitly re-confirmed by Valerii.
