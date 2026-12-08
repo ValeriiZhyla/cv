@@ -36,17 +36,18 @@ or claim items listed under **Explicitly Excluded**.
 - **Dates:** May 2024 – Present
 - **Location:** Remote, Germany
 - **Confirmed stack:**
-  - **Backend & distributed systems:** Java, Spring Boot, PostgreSQL, TimescaleDB (full production feature set), Kubernetes, NATS Core, NATS JetStream.
-  - **AI & engineering automation:** primarily Python, FastAPI, Model Context Protocol (MCP).
+  - **Backend & distributed systems:** Java, Spring Boot, PostgreSQL, TimescaleDB (full production feature set), CloudNativePG, Kubernetes, NATS Core, NATS JetStream, mTLS, OAuth 2.0/OIDC, JWT, RBAC.
+  - **AI & engineering automation:** primarily Python, FastAPI, SQLAlchemy, Pydantic, Model Context Protocol (MCP).
 - **Verified achievements:**
   1. **B2B integration productization:** Drove the transition from bespoke B2B integrations to reusable product capabilities across an enterprise software portfolio, adopted by approximately 10 major customers and established as the standard for new integrations.
-  2. **High-throughput energy data platform:** Owned the architecture and core implementation of a highly available energy data platform (Java, Spring Boot, NATS Core / NATS JetStream, PostgreSQL, Kubernetes), modernizing legacy components with horizontally scalable services designed for sustained 1M+ events/min and recovery from component failures.
+  2. **High-throughput energy data platform:** Owned the architecture and core implementation of a highly available energy data platform (Java, Spring Boot, NATS Core / NATS JetStream, PostgreSQL, TimescaleDB, CloudNativePG, Kubernetes), modernizing legacy components with horizontally scalable services designed for sustained 1M+ events/min and recovery from component failures. Served as primary technical point of contact for multiple teams adopting the platform, defining integration patterns, service boundaries, and rollout approaches.
   3. **Funded AI engineering initiative & MCP automation:** Launched a funded AI engineering initiative; technically lead a cross-team group of engineers developing Python/FastAPI MCP integrations and automation for code review, onboarding, and integration testing, used by dozens of employees across Engineering, QA, and Product.
   4. **Cross-team architectural leadership, ADRs & mentoring:** Initiated architectural improvements by identifying systemic bottlenecks, validating solutions through proofs of concept, running design evaluations and architecture reviews, writing ADRs, and guiding engineering teams through implementation and operational handover. Mentor engineers and run internal knowledge-sharing workshops on AI, Java, Spring Boot, and Kubernetes.
   5. **Service contracts & decoupling:** Drove the shift from rigid, centrally managed abstractions to team-owned data models and service contracts, designing and implementing the initial solutions while preserving stable external interfaces.
   6. **Automated Kubernetes / Helm installer (10+ products, ongoing):** Currently building a fully automated Helm-based Kubernetes infrastructure installer handling database migrations, secrets, and configuration across 10+ selectable enterprise products. *(Tailor-in for Platform/K8s-heavy roles; frame honestly as ongoing work unless updated.)*
   7. **Product-wide AI-ready documentation transformation (100+ engineers, ongoing):** Currently reforming product documentation across an organization of 100+ engineers into a structure that evolves alongside rapid AI-assisted development. *(Tailor-in for Staff/AI-transformation/DevEx roles; frame honestly as ongoing work.)*
-  8. **Production reliability, performance & security:** Hands-on ownership of observability, metrics, alerting, zero-downtime database migrations, JVM and PostgreSQL profiling, and zero-trust architecture principles.
+  8. **Zero-trust & service-to-service security:** Led the rollout of secure service-to-service communication using mTLS, OAuth 2.0, and JWT (plus OIDC and RBAC), establishing end-to-end authentication and encryption standards across microservices.
+  9. **Production reliability & performance:** Hands-on ownership of observability, metrics, alerting (Prometheus, Grafana, Loki), zero-downtime database migrations (Liquibase), and JVM / PostgreSQL profiling.
 
 ### Software Engineer (Part-time) — VIVAVIS AG
 - **Dates:** Jul 2021 – May 2024
@@ -90,12 +91,13 @@ or claim items listed under **Explicitly Excluded**.
 
 ### Core (Active, Interview-Ready)
 - **Languages:** Java (deep JVM), Python, SQL (deep DB/SQL), Bash
-- **Backend & APIs:** Spring Boot, FastAPI, REST, gRPC, GraphQL, Hibernate, JDBC, Apache Camel
+- **Backend & APIs:** Spring Boot, FastAPI, SQLAlchemy, Pydantic, REST, gRPC, GraphQL, OpenAPI / Swagger, Protobuf, Hibernate, JDBC, Apache Camel
 - **Distributed Systems & Messaging:** NATS Core, NATS JetStream, Apache Kafka, Event-Driven Architecture, Microservices
-- **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation
-- **Data & Storage:** PostgreSQL (profiling & tuning), TimescaleDB, CloudNativePG, Redis, SQLite, Oracle, Liquibase, Zero-Downtime DB Migrations
-- **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD (strong), Prometheus, Grafana, Alerting, Maven
-- **Testing, Security & Architecture:** JUnit, Mockito, Cucumber, TDD, Software Architecture, ADRs, Zero-Trust Architecture, UML, JVM Profiling
+- **AI & Developer Tooling:** Model Context Protocol (MCP), LLM evaluation pipelines, AI-assisted engineering automation, Coding Agents
+- **Data & Storage:** PostgreSQL (profiling & tuning), TimescaleDB, CloudNativePG, Redis, S3 / MinIO, SQLite, Oracle, Liquibase, Zero-Downtime DB Migrations
+- **Infrastructure, CI/CD & Observability:** Kubernetes, Helm, Docker, Docker Compose, GitLab CI/CD (strong), GitHub Actions, Nginx, Caddy, Traefik, Prometheus, Grafana, Loki, Alerting, Maven
+- **Security & Auth:** OAuth 2.0 / 2.1, OIDC, JWT, RBAC, mTLS, Zero-Trust Architecture
+- **Testing & Architecture:** JUnit, Mockito, Cucumber, Testcontainers, Playwright, TDD, Software Architecture, DDD (Domain-Driven Design), ADRs, UML, JVM Profiling
 
 ### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
 - **Cloud:** AWS
