@@ -100,7 +100,10 @@ or claim items listed under **Explicitly Excluded**.
 ### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
 - **Cloud:** AWS
 - **Observability:** OpenTelemetry
-- **Frontend (historical — IDS GmbH):** Vue.js
+- **Frontend / Full-stack:** JavaScript, HTML, CSS, React, Next.js (multiple full-stack projects); Vue.js (historical — IDS GmbH)
+
+### Academic / Prior Exposure (Context Only; Omit from Standard CVs Unless Directly Relevant)
+- **Languages (university background):** C, C++, Haskell, Prolog, Clojure
 
 ---
 
