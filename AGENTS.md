@@ -9,6 +9,7 @@ This repository holds Valerii Zhyla's LaTeX CV sources, shared layout (`style.te
   - `variants/ai-platform.tex` -> `dist/Valerii_Zhyla_CV_AI_Platform.pdf`
   - `variants/backend-de.tex` -> `dist/Valerii_Zhyla_CV_Backend_DE.pdf`
 - **Local-only tailored CVs (`tailored/`, gitignored):** per-application surgical variants created on demand via the `tailor-cv` skill. Never commit anything inside `tailored/`.
+- **Forking / adapting guide (`docs/adapting.md`):** step-by-step instructions when another user asks an agent to customize this template for their own CV.
 
 ## Core Invariants
 
