@@ -100,9 +100,9 @@ or claim items listed under **Explicitly Excluded**.
 - **Testing & Architecture:** JUnit, Mockito, Cucumber, Testcontainers, Playwright, TDD, Software Architecture, DDD (Domain-Driven Design), ADRs, UML, JVM Profiling
 
 ### Working Familiarity (Include Only When Relevant; Do Not Oversell as Primary Specialty)
-- **Cloud:** AWS
+- **Cloud & IaC:** AWS, Terraform
 - **Observability:** OpenTelemetry
-- **Frontend / Full-stack:** JavaScript, HTML, CSS, React, Next.js (multiple full-stack projects); Vue.js (historical — IDS GmbH)
+- **Frontend / Full-stack:** TypeScript, JavaScript, HTML, CSS, React, Next.js (multiple full-stack projects); Vue.js (historical — IDS GmbH)
 
 ### Academic / Prior Exposure (Context Only; Omit from Standard CVs Unless Directly Relevant)
 - **Languages (university background):** C, C++, Haskell, Prolog, Clojure
